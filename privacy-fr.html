@@ -12,111 +12,50 @@ main{margin:32px 0;padding:48px 54px;background:var(--paper);border:1px solid va
 <body><a class="skip" href="#content">Aller au contenu</a><div class="wrap">
 <header class="top"><a class="brand" href="index.html">Ma CAV</a><nav aria-label="Langues"><a href="privacy-en.html" lang="en" hreflang="en">English</a></nav></header>
 <main id="content"><h1>Politique de confidentialité de Ma CAV</h1>
-<p class="updated">Dernière mise à jour : 11 octobre 2026</p>
+<p class="updated">Dernière mise à jour : 29 novembre 2026</p>
 
-<p>
-Ma CAV est une application permettant de gérer une cave à vin, ses bouteilles,
-leur organisation et les informations associées.
-</p>
+<p>Ma CAV vous aide à gérer votre cave à vin, vos bouteilles, leurs emplacements et vos repas. Cette politique explique les informations utilisées par l’application, leur utilité et les services Apple susceptibles de les traiter.</p>
 
-<p>
-La protection de vos données est importante. Ma CAV a été conçue de manière
-à limiter au maximum la collecte et le traitement de données personnelles.
-</p>
+<h2>1. Votre cave et iCloud</h2>
+<p>Vos caves, bouteilles, vins, stocks, emplacements, photos et repas enregistrés sont conservés sur votre appareil. Selon votre configuration iCloud et la disponibilité du service, ces informations peuvent aussi être enregistrées et synchronisées entre vos appareils dans la base CloudKit privée d’Apple associée à votre compte iCloud.</p>
+<p>Les préférences et les compteurs d’utilisation, tels que les quotas gratuits de scans et de repas, sont conservés sur votre appareil. Ma CAV n’exploite pas de serveur propriétaire pour stocker votre cave.</p>
 
-<h2>1. Données enregistrées dans Ma CAV</h2>
+<h2>2. Appareil photo, photos et reconnaissance d’étiquettes</h2>
+<p>Lorsque vous choisissez de scanner une étiquette ou de prendre une photo, Ma CAV utilise l’appareil photo avec votre autorisation. Vous pouvez aussi sélectionner une image dans votre photothèque. L’image choisie sert à l’action demandée, par exemple reconnaître une étiquette ou associer une photo à un vin ou à une cave.</p>
+<p>La reconnaissance du texte des étiquettes utilise le framework Vision d’Apple sur votre appareil et recherche les vins dans le catalogue fourni avec l’application. Cette étape de reconnaissance ne transmet pas l’image à un service de reconnaissance exploité par le développeur. Les photos enregistrées dans votre cave peuvent ensuite être synchronisées par iCloud comme décrit ci-dessus.</p>
 
-<p>
-Les informations que vous saisissez dans Ma CAV, telles que vos caves,
-bouteilles, vins, emplacements, repas, préférences et autres informations
-associées à votre utilisation de l'application, peuvent être enregistrées
-et synchronisées à l'aide d'iCloud et de CloudKit, des services fournis
-par Apple.
-</p>
+<h2>3. Localisation et Plans d’Apple</h2>
+<p>Avec votre autorisation, Ma CAV peut utiliser votre position actuelle pour renseigner l’adresse et les coordonnées d’une cave. Le widget peut utiliser la localisation, lorsque le système l’autorise, pour afficher la cave la plus proche. La position n’est pas utilisée à des fins publicitaires ni pour constituer un historique de déplacements.</p>
+<p>Les adresses saisies et les coordonnées utilisées pour rechercher une adresse peuvent être traitées par les services de géocodage MapKit d’Apple. L’adresse et les coordonnées enregistrées d’une cave font partie de ses données et peuvent être synchronisées par iCloud. Vous pouvez saisir une adresse manuellement et gérer l’autorisation de localisation dans les réglages du système.</p>
 
-<h2>2. iCloud et CloudKit</h2>
-<p>Pour le stockage et la synchronisation en ligne des données utilisateur, Ma CAV utilise uniquement iCloud et CloudKit d’Apple, sans serveur propriétaire.</p>
+<h2>4. Génération de repas et Apple Intelligence</h2>
+<p>Lorsque vous demandez un repas ou une modification, Ma CAV utilise le framework Foundation Models d’Apple. Selon la disponibilité et les limites d’utilisation, les requêtes peuvent être traitées par le service Private Cloud Compute d’Apple ou par le modèle Apple Intelligence sur votre appareil. L’application revient au modèle local lors de certaines erreurs de réseau, de quota ou de disponibilité du service.</p>
+<p>La génération utilise les informations nécessaires à votre demande : indications et préférences choisies, nombre de convives, date du repas, modes de cuisson, vins sélectionnés ou disponibles, et repas existant en cas de modification. Avec Private Cloud Compute, le contenu pertinent de la requête est envoyé au service d’Apple pour traitement. Avec le modèle local, la requête est traitée sur l’appareil. Ma CAV n’envoie pas ces requêtes à un serveur d’intelligence artificielle exploité par le développeur.</p>
+<p>Les repas enregistrés peuvent être synchronisés par iCloud. L’accès aux modèles dépend de l’appareil, des réglages Apple Intelligence, des langues prises en charge et de la disponibilité des services Apple. Les traitements d’Apple sont régis par ses conditions et ses informations de confidentialité applicables : <a href="https://www.apple.com/fr/privacy/">Confidentialité Apple</a>.</p>
 
-<p>
-Ma CAV utilise les technologies iCloud et CloudKit d'Apple afin de permettre
-le stockage et, lorsque cette fonctionnalité est disponible, la synchronisation
-de vos données entre vos appareils.
-</p>
+<h2>5. Calendrier, Rappels et notifications</h2>
+<p>Lorsque vous choisissez d’ajouter un repas au Calendrier, Ma CAV prépare un événement contenant son titre, sa date et les informations du menu. Lorsque vous choisissez d’ajouter des ingrédients à Rappels, l’application demande votre autorisation, lit les listes disponibles pour vous permettre d’en choisir une, puis ajoute les ingrédients sélectionnés. Ma CAV n’utilise pas vos événements existants ni le contenu de vos rappels pour générer des repas.</p>
+<p>Les événements et rappels créés sont gérés par les comptes configurés dans ces applications et peuvent être synchronisés par leurs fournisseurs. Vous pouvez gérer les autorisations dans les réglages du système.</p>
+<p>Avec votre autorisation, Ma CAV programme des notifications locales, notamment pour les fenêtres de dégustation. La synchronisation CloudKit utilise aussi les notifications distantes d’Apple. Des résumés de l’inventaire sont partagés entre Ma CAV et ses widgets au moyen d’un App Group sur votre appareil afin que les widgets puissent afficher votre cave.</p>
 
-<p>
-Ces données sont associées à votre compte iCloud et sont traitées par Apple
-conformément aux conditions et politiques de confidentialité applicables
-aux services Apple.
-</p>
+<h2>6. Achats et abonnements</h2>
+<p>Apple traite les achats et abonnements via l’App Store. Ma CAV utilise les informations vérifiées de transaction et d’état d’abonnement pour déterminer l’accès aux fonctions Plus et aux offres de lancement. L’application ne reçoit pas vos coordonnées de paiement complètes, telles que votre numéro de carte bancaire.</p>
 
-<p>
-Ma CAV n'exploite pas de serveur propriétaire destiné à stocker une copie
-de votre cave ou de son contenu.
-</p>
+<h2>7. Publicité, suivi et liens externes</h2>
+<p>Ma CAV ne contient pas de publicité, ne réalise pas de suivi ni de profilage publicitaire et ne vend pas vos données. L’application n’intègre pas de SDK tiers de publicité ou d’analyse d’audience.</p>
+<p>Si vous ouvrez un site externe depuis Ma CAV, la politique de confidentialité de ce site s’applique à votre visite. Les services Apple utilisés par l’application traitent les informations selon les conditions et politiques de confidentialité applicables d’Apple.</p>
 
-<h2>3. Publicité et profilage</h2>
-<p>Ma CAV ne contient pas de publicité et ne réalise aucun profilage des utilisateurs.</p>
+<h2>8. Courriels d’assistance</h2>
+<p>Si vous choisissez d’envoyer un courriel d’assistance, le développeur reçoit votre adresse électronique, votre message et les informations que vous y incluez. L’application peut préparer des renseignements techniques tels que sa version, l’appareil, la version du système et, si nécessaire, un diagnostic de stockage. Vous pouvez relire et modifier le courriel avant son envoi. Ces informations ne sont pas envoyées automatiquement par courriel.</p>
 
-<p>
-Ma CAV n'utilise pas les données contenues dans votre cave à des fins
-publicitaires et ne réalise pas de profilage publicitaire de ses utilisateurs.
-</p>
+<h2>9. Vos choix et la suppression des données</h2>
+<p>Vous pouvez modifier ou supprimer les données de votre cave à l’aide des fonctions de l’application, y compris sa corbeille de récupération lorsqu’elle s’applique, et gérer les données synchronisées dans les réglages iCloud de votre compte Apple. La suppression de données dans Ma CAV ne supprime pas les événements, rappels ou fichiers exportés créés séparément ; gérez-les dans les applications ou espaces de stockage correspondants.</p>
+<p>Vous pouvez retirer les autorisations d’accès à l’appareil photo, aux photos, à la localisation, au calendrier, aux rappels et aux notifications dans les réglages du système. Le refus d’une autorisation empêche la fonction optionnelle concernée d’accéder à cette ressource.</p>
 
-<p>
-Ma CAV ne vend pas les données relatives à votre utilisation de l'application
-à des tiers.
-</p>
+<h2>10. Modifications de cette politique</h2>
+<p>Cette politique peut évoluer avec Ma CAV. La date de dernière mise à jour figure en haut de cette page.</p>
 
-<h2>4. Achats et abonnements</h2>
-
-<p>
-Les achats et abonnements proposés dans Ma CAV sont traités par Apple
-via l'App Store.
-</p>
-
-<p>
-Ma CAV n'a pas accès aux informations complètes relatives à votre moyen
-de paiement, telles que votre numéro de carte bancaire.
-</p>
-
-<p>
-Certaines informations techniques relatives à l'état de vos achats ou
-abonnements peuvent être utilisées par l'application afin de déterminer
-les fonctionnalités auxquelles vous avez accès.
-</p>
-
-<h2>5. Suppression des données</h2>
-
-<p>
-Vous pouvez supprimer les données que vous avez créées dans Ma CAV à partir
-des fonctionnalités disponibles dans l'application.
-</p>
-
-<p>
-Certaines données synchronisées peuvent également être gérées par
-l'intermédiaire des réglages iCloud de votre compte Apple.
-</p>
-
-<h2>6. Modifications de cette politique</h2>
-
-<p>
-Cette politique de confidentialité peut être mise à jour afin de refléter
-les évolutions de Ma CAV ou de ses fonctionnalités.
-</p>
-
-<p>
-La date de dernière mise à jour est indiquée en haut de cette page.
-</p>
-
-<h2>7. Contact</h2>
-
-<p>
-Pour toute question concernant cette politique de confidentialité ou
-Ma CAV, vous pouvez contacter le développeur à l'adresse suivante :
-</p>
-
-<p>
-<a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a>
-</p></main>
+<h2>11. Contact</h2>
+<p>Pour toute question sur cette politique, vos données ou Ma CAV, contactez le développeur à l’adresse <a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a>.</p></main>
 <footer><nav aria-label="Informations juridiques"><a href="privacy-fr.html">Confidentialité</a><a href="terms-fr.html">Conditions d’utilisation</a><a href="mailto:contact.gb19@gmail.com">Contact</a></nav>Ma CAV · <a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a></footer>
 </div></body></html>

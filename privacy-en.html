@@ -12,107 +12,50 @@ main{margin:32px 0;padding:48px 54px;background:var(--paper);border:1px solid va
 <body><a class="skip" href="#content">Skip to content</a><div class="wrap">
 <header class="top"><a class="brand" href="index.html">Ma CAV</a><nav aria-label="Languages"><a href="privacy-fr.html" lang="fr" hreflang="fr">Français</a></nav></header>
 <main id="content"><h1>Ma CAV Privacy Policy</h1>
-<p class="updated">Last updated: October 11, 2026</p>
+<p class="updated">Last updated: November 29, 2026</p>
 
-<p>
-Ma CAV is an application designed to help users manage their wine cellar,
-bottles, storage locations and related information.
-</p>
+<p>Ma CAV helps you manage your wine cellar, bottles, storage locations and meals. This policy explains what information the app uses, why it uses it and which Apple services may process it.</p>
 
-<p>
-Ma CAV is designed to minimize the collection and processing of personal data.
-</p>
+<h2>1. Your cellar and iCloud</h2>
+<p>Your cellars, bottles, wines, stock, storage locations, photos and saved meals are stored on your device. Depending on your iCloud configuration and service availability, this information may also be stored and synchronized between your devices through Apple's private CloudKit database associated with your iCloud account.</p>
+<p>Preferences and feature usage counters, such as free scan and meal allowances, are stored on your device. Ma CAV does not operate its own server for storing your cellar.</p>
 
-<h2>1. Data stored in Ma CAV</h2>
+<h2>2. Camera, photos and label recognition</h2>
+<p>When you choose to scan a label or take a photo, Ma CAV uses the camera with your permission. You may also select a photo from your photo library. The selected image is used for the action you request, such as recognizing a label or attaching a photo to a wine or cellar.</p>
+<p>Label text recognition uses Apple's Vision framework on your device and searches the wine catalog bundled with the app. The recognition step does not upload the image to a developer-operated recognition service. Photos you save in your cellar may subsequently be synchronized through iCloud as described above.</p>
 
-<p>
-Information you enter into Ma CAV, including your cellars, bottles, wines,
-storage locations, meals, preferences and other information related to your
-use of the application, may be stored and synchronized using Apple's iCloud
-and CloudKit services.
-</p>
+<h2>3. Location and Apple Maps</h2>
+<p>With your permission, Ma CAV can use your current location to fill in a cellar's address and coordinates. The widget can use location, when authorized by the system, to display the nearest cellar. Location is not used for advertising or to build a travel history.</p>
+<p>Addresses you enter and coordinates used for address lookup may be processed by Apple's MapKit geocoding services. A cellar's saved address and coordinates form part of your cellar data and may synchronize through iCloud. You can enter an address manually and manage location access in system settings.</p>
 
-<h2>2. iCloud and CloudKit</h2>
-<p>For online storage and synchronization of user data, Ma CAV uses only Apple’s iCloud and CloudKit, without any proprietary server.</p>
+<h2>4. Meal generation and Apple Intelligence</h2>
+<p>When you request a meal or a revision, Ma CAV uses Apple's Foundation Models framework. Depending on availability and usage limits, requests may run through Apple's Private Cloud Compute service or use the on-device Apple Intelligence model. The app falls back to the on-device model for certain network, quota or service availability errors.</p>
+<p>Generation uses information needed for your request: your instructions and selected preferences, guest count, meal date, cooking methods, selected or available wines, and an existing meal when you request a revision. When Private Cloud Compute is used, the relevant request content is sent to Apple's service for processing. On-device generation processes the request locally. Ma CAV does not send these requests to a developer-operated AI server.</p>
+<p>Saved meal results may synchronize through iCloud. Model access depends on your device, Apple Intelligence settings, supported languages and Apple's service availability. Apple's processing is governed by its applicable terms and privacy information: <a href="https://www.apple.com/privacy/">Apple Privacy</a>.</p>
 
-<p>
-Ma CAV uses Apple's iCloud and CloudKit technologies to provide data storage
-and, where available, synchronization between your devices.
-</p>
+<h2>5. Calendar, Reminders and notifications</h2>
+<p>When you choose to add a meal to Calendar, Ma CAV prepares an event containing the meal's title, date and menu information. When you choose to add ingredients to Reminders, the app requests permission, reads the available reminder lists so you can choose one, and adds the selected ingredients. Ma CAV does not use your existing calendar events or reminder contents for meal generation.</p>
+<p>Calendar and reminder items you create are managed by the accounts configured in those apps and may synchronize through their providers. You can manage permissions in system settings.</p>
+<p>With your permission, Ma CAV schedules local notifications for features such as drinking windows. CloudKit synchronization also uses Apple's remote notifications. Inventory summaries are shared between Ma CAV and its widgets through an App Group on your device so widgets can display your cellar information.</p>
 
-<p>
-This data is associated with your iCloud account and is processed by Apple
-in accordance with Apple's applicable terms and privacy policies.
-</p>
+<h2>6. Purchases and subscriptions</h2>
+<p>Apple processes purchases and subscriptions through the App Store. Ma CAV uses verified transaction and subscription status information to determine your access to Plus features and introductory offers. The app does not receive your full payment details, such as your card number.</p>
 
-<p>
-Ma CAV does not operate its own server for storing a copy of your wine
-cellar or its contents.
-</p>
+<h2>7. Advertising, tracking and external links</h2>
+<p>Ma CAV contains no advertising, does not perform advertising tracking or profiling, and does not sell your data. The app does not include a third-party advertising or analytics SDK.</p>
+<p>If you open an external website from Ma CAV, that website's privacy policy applies to your visit. Apple services used by the app process information under Apple's applicable terms and privacy policies.</p>
 
-<h2>3. Advertising and profiling</h2>
-<p>Ma CAV contains no advertising and does not profile users.</p>
+<h2>8. Support emails</h2>
+<p>If you choose to send a support email, the developer receives your email address, your message and any information you include. The app can prepare technical details such as the app version, device, system version and, when relevant, a persistence diagnostic. You can review and edit the email before sending it. These details are not emailed automatically.</p>
 
-<p>
-Ma CAV does not use the contents of your wine cellar for advertising purposes
-and does not perform advertising profiling of its users.
-</p>
+<h2>9. Your controls and deleting data</h2>
+<p>You can edit or delete cellar data using the app's controls, including its recovery bin where applicable, and manage synchronized data through your Apple Account's iCloud settings. Deleting data from Ma CAV does not delete calendar events, reminders or exported files you have separately created; manage these in their respective apps or storage locations.</p>
+<p>You can revoke camera, photo, location, calendar, reminders and notification permissions in system settings. Refusing a permission prevents the related optional function from accessing that resource.</p>
 
-<p>
-Ma CAV does not sell data relating to your use of the application to
-third parties.
-</p>
+<h2>10. Changes to this policy</h2>
+<p>This policy may be updated as Ma CAV changes. The date of the most recent update appears at the top of this page.</p>
 
-<h2>4. Purchases and subscriptions</h2>
-
-<p>
-Purchases and subscriptions offered through Ma CAV are processed by Apple
-through the App Store.
-</p>
-
-<p>
-Ma CAV does not have access to your complete payment information, such as
-your credit or debit card number.
-</p>
-
-<p>
-Technical information relating to the status of purchases or subscriptions
-may be used by the application to determine which features you are entitled
-to access.
-</p>
-
-<h2>5. Deleting your data</h2>
-
-<p>
-You can delete data you have created in Ma CAV using the features available
-within the application.
-</p>
-
-<p>
-Certain synchronized data may also be managed through the iCloud settings
-associated with your Apple Account.
-</p>
-
-<h2>6. Changes to this Privacy Policy</h2>
-
-<p>
-This Privacy Policy may be updated to reflect changes to Ma CAV or its
-features.
-</p>
-
-<p>
-The date of the most recent update is displayed at the top of this page.
-</p>
-
-<h2>7. Contact</h2>
-
-<p>
-If you have any questions regarding this Privacy Policy or Ma CAV, you may
-contact the developer at:
-</p>
-
-<p>
-<a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a>
-</p></main>
+<h2>11. Contact</h2>
+<p>For questions about this policy, your data or Ma CAV, contact the developer at <a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a>.</p></main>
 <footer><nav aria-label="Legal information"><a href="privacy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Use</a><a href="mailto:contact.gb19@gmail.com">Contact</a></nav>Ma CAV · <a href="mailto:contact.gb19@gmail.com">contact.gb19@gmail.com</a></footer>
 </div></body></html>
